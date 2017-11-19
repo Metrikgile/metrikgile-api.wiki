@@ -1,4 +1,4 @@
-# Issue workflow
+# Labels
 
 | Label | Description |
 |---|---|
